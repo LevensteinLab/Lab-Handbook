@@ -5,6 +5,12 @@ Over the course of your time in the lab, you'll give a lot of presentations — 
 A heads up: I care about this a lot, and I'll give you a lot of feedback on your presentations. That's a good thing. The goal is to help you become someone who can walk into any room and clearly explain what you're doing and why it matters.
 
 
+### Present early and often
+
+Take every reasonable opportunity to present your work: lab meeting, departmental events, posters, conferences. Each deadline is a push to step back, think about what you have so far, wrap up loose ends, and clean up your plots. And the more often you have them, the less big a deal each one becomes, because they stack: every presentation leaves you with material (figures, slides, a version of the story) to start the next one from. This matters at every career stage, and especially for postdocs.
+
+The same logic works for writing. I'll often suggest getting to a full draft of a paper by some upcoming deadline, like a conference. Full doesn't mean good. It means editable to good, and that's a much easier thing to get to than you think. That being said, deadlines pile up (posters, fellowships, manuscripts) and you can't hit all of them at full effort. If two are colliding, let's talk about which one actually matters.
+
 ### Lab Meeting Presentations
 
 Your first opportunities to present any project will be in lab meeting. This is your chance to start to develop your story, bring the group up to speed on your project, get feedback, and work through challenges together. Here's what a lab meeting presentation should look like:

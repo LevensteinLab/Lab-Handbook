@@ -32,3 +32,9 @@ Whichever option you choose, check in with me first so we know what's being spen
 - Location (e.g Washington D.C.)
 - Talk Title (name of your poster or presentation)
 - Receipts (ensure you are forwarding any eReceipts or scanning any physical receipts you get, for confirmation of purchase)
+
+## Meals and other costs while you're there
+
+For meals, you have two options. You can save every receipt and get reimbursed for what you actually spent, or you can claim a per diem, a flat daily amount for food that doesn't need any receipts. The per diem rate depends on the city you're traveling to, and Yale's [travel policy](https://your.yale.edu/policies-procedures/3301-travel-university-business#3301.5) explains how it's set. I'd recommend the per diem. It's much less hassle, and it comfortably covers normal meals.
+
+Everything else you pay for during the trip (Ubers, taxis, metro, and so on) still needs a receipt. When you get back, send those receipts to Liz (elizabeth.wallack@yale.edu) along with your per diem request.

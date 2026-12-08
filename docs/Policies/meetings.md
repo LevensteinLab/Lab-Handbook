@@ -50,3 +50,7 @@ Lab meeting is every Thursday at 10AM. We follow a rotation where each person al
 **Journal club** works a bit differently from the standard format: one person picks the paper, but everyone reads it, and each lab member is assigned a figure or two to walk the group through. You should come prepared to explain your assigned figure (no slides needed), answer questions about it, and ask the group about anything you didn't understand. If there are supplemental figures or methods associated with your figure, you should be familiar with those as well. It's OK to not understand everything fully — the point of journal club is to talk through and learn together. There will usually be many interesting papers to pick from in the #papers channel on Slack.
 
 The Geiller lab also has lab meeting on Mondays at 9AM, and everyone in our group is welcome to join. If you're interested in hippocampal circuits, I'd encourage you to sit in on theirs as well — it's a great way to broaden your exposure and build connections across labs.
+
+### Department Talks
+
+The Neuroscience department's RIP (Research in Progress) talks are the main forum for interaction between labs in the department, and I'd encourage you to go when you can. They're a good way to learn what other labs are working on, meet people outside our group, and see a lot of examples of how people present unfinished work. If you're not getting the email announcements, let me know and we'll get you added.

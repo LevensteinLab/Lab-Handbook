@@ -52,6 +52,25 @@ To get started visit this page for [some info](https://docs.ycrc.yale.edu/cluste
 ### QOS-Based GPU Allocation
 By default, jobs are submitted with standard priority. This means that when cluster resources are scarce, these jobs can be preempted, or terminated, in favor of high-priority jobs. This isn't generally a problem for shorter jobs, but for long jobs that are resource-intensive, it may make sense to submit a high-priority job using a SLURM mechanism called QOS (Quality of Service). Our lab has a certain number of guaranteed resources which you can gain access by using the `--qos=qos_levenstein` along with `salloc` or `sbatch`. See the [Misha Guide](https://ood-misha.ycrc.yale.edu/public/misha/04-qos.html) for more info. It's also recommended to use checkpoints in case a job does get terminated.
 
+### Why is my job stuck in the queue?
+Misha is shared, and when it's busy, waits on `gpu`, `day` and even `week` can stretch to hours or days, even for jobs that only ask for one CPU and a few GB of memory. A few things that help:
+
+* **Test in an interactive job, submit the long stuff.** Do debugging and short analyses in an interactive session (you usually get one much faster), and save batch jobs for things that are long, already tested, or run in parallel. `gpu_devel` is good for quick GPU tests.
+* **Small networks often run fine on CPU.** Speed is basically the only difference. Watch out for errors when loading a checkpoint saved on GPU onto a CPU job, or vice versa.
+* **Know about fairshare.** Job priority goes down when our *group* has used a lot of compute over the past few weeks, so a big sweep can push your (and your labmates') later jobs down the queue for a while. It recovers over time. `sprio -j JOBID` shows what's setting a pending job's priority, and `sshare -a -A GROUP` shows recent usage by group members. See the [YCRC fairshare docs](https://docs.ycrc.yale.edu/clusters-at-yale/job-scheduling/fairshare/) for details.
+* **Request accurate time and resources.** Shorter, accurate walltime requests are more likely to get backfilled into gaps in the schedule, and bundling many similar jobs into a `dsq` job array helps too.
+* **Use the lab QOS** (above) for long jobs that really matter.
+* **If waits are unreasonable, email Ping** She can tell you whether it's general load or something about how your jobs are set up.
+
+### Storage is shared
+
+The lab's project storage on Misha is one shared allocation, and it fills up faster than you'd think (model checkpoints and intermediate outputs add up). When it's full, everyone's jobs start failing, not just yours. So:
+
+* **Check it now and then.** `getquota` shows how much space you and the group are using.
+* **Clean up as you go.** Delete old checkpoints, failed runs, and intermediate files you can regenerate. Doing a sweep after you finish a batch of experiments is much easier than doing one months later when you've forgotten what everything is.
+* **Put large temporary files in scratch,** not project. Scratch is purged automatically after a while, so don't keep anything there you can't regenerate. See the [YCRC storage docs](https://docs.ycrc.yale.edu/data/hpc-storage/) for the details of each space.
+* **If you really need more space, tell Dan.** We can ask YCRC about expanding the allocation, but it costs money, so cleaning up comes first.
+
 ### Cheat Sheet
 
 * Interactive jobs:
