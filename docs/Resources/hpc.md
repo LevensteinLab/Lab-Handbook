@@ -70,7 +70,7 @@ The lab's project storage on Misha is one shared allocation, and it fills up fas
 * **Check it now and then.** `getquota` shows how much space you and the group are using.
 * **Clean up as you go.** Delete old checkpoints, failed runs, and intermediate files you can regenerate. Doing a sweep after you finish a batch of experiments is much easier than doing one months later when you've forgotten what everything is.
 * **Put large temporary files in scratch,** not project. Scratch is purged automatically after a while, so don't keep anything there you can't regenerate. See the [YCRC storage docs](https://docs.ycrc.yale.edu/data/hpc-storage/) for the details of each space.
-* **If you really need more space, tell Dan.** We can ask YCRC about expanding the allocation, but it costs money, so cleaning up comes first.
+* **If you really need more space, tell Dan.** We can ask YCRC about expanding the allocation.
 
 ### Cheat Sheet
 
