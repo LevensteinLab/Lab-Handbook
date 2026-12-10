@@ -4,6 +4,19 @@ The lab has a Claude Teams subscription. Claude is an AI assistant that can help
 
 To join the lab's team plan, use this invite link: [Request Access to Claude Teams](https://claude.ai/join/org#p_TA9fESEMsrQkiZV3pJFQ). You'll need to sign up for a Claude account (or link your existing one) and your request will be approved by the team admin. The above link expires 10/29/2026. If the link has expired, ask Dan for a new one and update this page.
 
+## Installation.
+
+There are two main options: running the Claude Code harness in your terminal, or running it through a separate chatbox extension. To install into your terminal, run the following command:
+
+```curl -fsSL https://claude.ai/install.sh | bash ```
+
+Occasionally, I have found that you may need to uninstall and reinstall the harness to get access to new models. If you installed it into your terminal with the command above, you can uninstall with this command: 
+
+```npm uninstall -g @anthropic-ai/claude-code ```
+
+Reinstalling with the `curl` command and logging in should then give you access to those new models. More information can be found on [this tutorial page](https://academy.claude.com/courses/claude-code-101/installing-claude-code) from Anthropic.
+
+
 ## Usage limits
 
 Standard seats come with a usage limit. When you hit it, your account should switch over to the lab's usage credits so you can keep working (credits are capped per person per month). If it doesn't switch, and you get a message that you've hit your limit and Claude won't accept prompts, let Dan know and he'll fix it.
