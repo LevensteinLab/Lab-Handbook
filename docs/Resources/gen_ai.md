@@ -8,6 +8,7 @@ There has been immense progress in the last 2-3 years regarding the use of langu
 4. [Slide from Patrick Mineault on potential pros of AI use (Dan on Bluesky)](https://bsky.app/profile/dlevenstein.bsky.social/post/3lxz5nnhfi22w)
 5. [Should neuroscientists 'vibe code'?(Benjamin Dichter, The Transmitter)](https://www.thetransmitter.org/craft-and-careers/should-neuroscientists-vibe-code/)
 6. [AI agents are aeroplanes for the mind: five ways to ensure that scientists are responsible pilots](https://www.nature.com/articles/d41586-026-00665-y)
+7. [When A.I. Comes for Your Purpose in Life (The Daily, with Steven Strogatz)](https://open.spotify.com/episode/31voblXKw2y8zqxDl72i3w). A mathematician on what AI tools are changing about doing math, and what might get lost if the answers arrive without the struggle. The line I keep coming back to: it's like a new telescope, so where are you going to point it?
 
 ### Claude Teams Access
 The lab has a Claude Teams subscription. See the [Claude Teams page](https://levensteinlab.github.io/Lab-Handbook/Resources/claude_teams/) for how to join and get started.

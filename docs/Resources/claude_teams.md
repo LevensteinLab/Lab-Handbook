@@ -11,3 +11,17 @@ Standard seats come with a usage limit. When you hit it, your account should swi
 If you find yourself hitting the limit regularly, ask Dan to upgrade you to a premium seat. That's usually cheaper for the lab than running through credits every month, and you shouldn't ration a tool that's helping your research. Premium seats also come with access to other models (with their own, separate quotas), so if you hit a dead end with one, try another.
 
 For guidelines on using generative AI responsibly and effectively in research, see the [GenAI](https://levensteinlab.github.io/Lab-Handbook/Resources/gen_ai/) page.
+
+
+## Usage limits
+
+Standard seats come with a usage limit. When you hit it, your account should switch over to the lab's usage credits so you can keep working (credits are capped per person per month). If it doesn't switch, and you get a message that you've hit your limit and Claude won't accept prompts, let Dan know and he'll fix it.
+
+If you find yourself hitting the limit regularly, ask Dan to upgrade you to a premium seat. That's usually cheaper for the lab than running through credits every month, and you shouldn't ration a tool that's helping your research. Premium seats also come with access to other models (with their own, separate quotas), so if you hit a dead end with one, try another.
+
+## Shared skills
+
+Skills are reusable instructions that teach Claude how to do a specific task the way you want it done. Anyone in the lab can share a skill they've built to our Claude organization, and everyone else can then find and install it from the skill search in Claude. For example, the lab has a plotting-style skill that makes, restyles, and arranges figure panels to match a consistent style, which can save a lot of time in Illustrator before a poster deadline.
+
+If you build a skill that would save your labmates time, please share it to the organization and post in Slack so people know it exists. And before you build one from scratch, check whether someone already has.
+
